@@ -1,0 +1,47 @@
+.add-transaction-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.add-transaction-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-transaction-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-transaction-container input,
+.add-transaction-container select,
+.add-transaction-container button {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-transaction-container button {
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+.add-transaction-container button:hover {
+  background-color: #1565c0;
+}
+
+.suggested-category {
+  font-size: 13px;
+  color: #1976d2;
+  text-align: center;
+  margin: 5px 0;
+}
